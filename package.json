@@ -13,7 +13,12 @@
     "typecheck": "tsc --noEmit -p tsconfig.json && tsc --noEmit -p cypress/tsconfig.json",
     "cy:open": "cypress open",
     "cy:component": "cypress run --component",
-    "test:component": "cypress run --component"
+    "test:component": "cypress run --component",
+    "serve": "tsx server/index.ts",
+    "cy:e2e": "cypress run --e2e",
+    "test:e2e": "npm run build && start-server-and-test serve http://localhost:3001/api/health \"cypress run --e2e --spec 'cypress/e2e/ui/**/*.cy.ts'\"",
+    "test:api": "npm run build && start-server-and-test serve http://localhost:3001/api/health \"cypress run --e2e --spec 'cypress/e2e/api/**/*.cy.ts'\"",
+    "test:all": "npm run build && start-server-and-test serve http://localhost:3001/api/health \"cypress run --e2e\" && npm run test:component"
   },
   "license": "MIT",
   "dependencies": {
