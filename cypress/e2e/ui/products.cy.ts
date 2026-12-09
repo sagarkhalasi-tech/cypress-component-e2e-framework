@@ -1,6 +1,6 @@
 import { productsPage } from '../../pages/ProductsPage';
 
-describe('Products (E2E)', () => {
+describe('Products (E2E)', { tags: ['@e2e', '@regression'] }, () => {
   it('shows all products from the real API', () => {
     cy.intercept('GET', '/api/products*').as('getProducts');
     productsPage.visit();

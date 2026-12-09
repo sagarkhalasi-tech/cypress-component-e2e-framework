@@ -1,6 +1,6 @@
 import { CartSummary } from '../../src/components/CartSummary';
 
-describe('CartSummary component', () => {
+describe('CartSummary component', { tags: ['@component', '@regression'] }, () => {
   it('shows the total and a plural item count', () => {
     cy.mount(<CartSummary total={101.5} count={4} onCheckout={cy.stub()} />);
     cy.get('[data-cy=item-count]').should('have.text', '4 items');

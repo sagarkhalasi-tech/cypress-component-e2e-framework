@@ -2,7 +2,7 @@ import { cartPage } from '../../pages/CartPage';
 import { checkoutPage } from '../../pages/CheckoutPage';
 import { productsPage } from '../../pages/ProductsPage';
 
-describe('Checkout (E2E)', () => {
+describe('Checkout (E2E)', { tags: ['@e2e', '@regression'] }, () => {
   const fillCart = () => {
     productsPage.visit();
     productsPage.addToCart('Wireless Mouse').addToCart('Webcam HD');

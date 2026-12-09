@@ -1,7 +1,7 @@
 import { ProductCard } from '../../src/components/ProductCard';
 import { mouse, usbHub } from '../support/fixtures';
 
-describe('ProductCard component', () => {
+describe('ProductCard component', { tags: ['@component', '@regression'] }, () => {
   it('shows name, price and stock', () => {
     cy.mount(<ProductCard product={mouse} onAdd={cy.stub()} />);
     cy.get('[data-cy=product-name]').should('have.text', 'Wireless Mouse');
@@ -26,6 +26,6 @@ describe('ProductCard component', () => {
 
   it('has an accessible button label', () => {
     cy.mount(<ProductCard product={mouse} onAdd={cy.stub()} />);
-    cy.get('[data-cy=add-to-cart]').should('have.attr', 'aria-label', 'Add Wireless Mouse to cart');
+    cy.get('[data-cy=add-to-cart]').should('have.attr', 'aria-label', 'Add to cart: Wireless Mouse');
   });
 });

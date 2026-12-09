@@ -1,5 +1,8 @@
 name: CI
 
+env:
+  CYPRESS_ENV: ci
+
 on:
   push:
     branches: [main]
@@ -33,12 +36,13 @@ jobs:
         with:
           component: true
           install-command: npm ci
-      - name: Upload screenshots and videos
+      - name: Upload HTML report, screenshots and videos
         if: always()
         uses: actions/upload-artifact@v4
         with:
-          name: component-media
+          name: component-report-and-media
           path: |
+            cypress/reports/component
             cypress/screenshots
             cypress/videos
           if-no-files-found: ignore
@@ -58,12 +62,13 @@ jobs:
       - run: npm run build
       - name: Run E2E and API tests against the local app
         run: npx start-server-and-test serve http://localhost:3001/api/health "cypress run --e2e"
-      - name: Upload screenshots and videos
+      - name: Upload HTML report, screenshots and videos
         if: always()
         uses: actions/upload-artifact@v4
         with:
-          name: e2e-media
+          name: e2e-report-and-media
           path: |
+            cypress/reports/e2e
             cypress/screenshots
             cypress/videos
           if-no-files-found: ignore

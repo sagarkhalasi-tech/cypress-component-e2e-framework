@@ -1,6 +1,6 @@
 import { CheckoutForm } from '../../src/components/CheckoutForm';
 
-describe('CheckoutForm component', () => {
+describe('CheckoutForm component', { tags: ['@component', '@regression'] }, () => {
   it('shows both validation errors when submitted empty', () => {
     const onSubmit = cy.stub().as('onSubmit');
     cy.mount(<CheckoutForm onSubmit={onSubmit} />);

@@ -1,0 +1,5 @@
+{
+  "baseUrl": "http://localhost:3001",
+  "retries": { "runMode": 2, "openMode": 0 },
+  "expose": { "apiUrl": "http://localhost:3001/api", "envName": "ci" }
+}

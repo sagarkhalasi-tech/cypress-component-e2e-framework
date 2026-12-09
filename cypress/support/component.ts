@@ -1,9 +1,13 @@
+import 'cypress-mochawesome-reporter/register';
+import { register as registerGrep } from '@cypress/grep';
 import { mount } from 'cypress/react';
 import { MemoryRouter } from 'react-router-dom';
 import { createElement } from 'react';
 import type { ReactNode } from 'react';
 import { ShopProvider } from '../../src/state/shop';
 import '../../src/styles.css';
+
+registerGrep();
 
 declare global {
   // eslint-disable-next-line @typescript-eslint/no-namespace

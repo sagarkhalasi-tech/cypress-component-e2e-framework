@@ -1,0 +1,5 @@
+{
+  "baseUrl": "https://staging.demo-shop.example.com",
+  "retries": { "runMode": 2, "openMode": 0 },
+  "expose": { "apiUrl": "https://staging.demo-shop.example.com/api", "envName": "staging" }
+}
