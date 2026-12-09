@@ -1,0 +1,5 @@
+{
+  "valid": { "email": "qa@example.com", "password": "Password123!", "name": "Sagar QA" },
+  "wrongPassword": { "email": "qa@example.com", "password": "wrong-password" },
+  "unknown": { "email": "nobody@example.com", "password": "Password123!" }
+}

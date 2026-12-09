@@ -1,0 +1,5 @@
+[
+  { "id": 1, "name": "Wireless Mouse", "price": 25.5, "category": "accessories", "stock": 40 },
+  { "id": 3, "name": "USB-C Hub", "price": 45, "category": "accessories", "stock": 0 },
+  { "id": 4, "name": "27\" Monitor", "price": 219, "category": "displays", "stock": 8 }
+]

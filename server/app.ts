@@ -105,7 +105,6 @@ export function createApp() {
 
   app.post('/api/reset', (_req, res) => {
     orders = [];
-    tokens.clear();
     res.json({ status: 'reset' });
   });
 
