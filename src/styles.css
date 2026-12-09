@@ -1,0 +1,16 @@
+:root { font-family: system-ui, sans-serif; color: #1a1a1a; background: #fff; }
+body { margin: 0; }
+main { max-width: 900px; margin: 0 auto; padding: 1rem; }
+.header { display: flex; justify-content: space-between; align-items: center; padding: 0.75rem 1rem; background: #1f2937; }
+.header a, .header span { color: #fff; margin-right: 1rem; }
+.header .brand { font-weight: 700; font-size: 1.2rem; }
+.header button { margin-left: 0.5rem; }
+.grid { list-style: none; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(200px, 1fr)); gap: 1rem; }
+.card { border: 1px solid #d1d5db; border-radius: 8px; padding: 1rem; }
+.badge { background: #fee2e2; color: #7f1d1d; padding: 2px 8px; border-radius: 4px; }
+.stock { color: #374151; }
+.field { margin-bottom: 1rem; display: flex; flex-direction: column; max-width: 320px; }
+.error { color: #b91c1c; }
+.cart-line { display: flex; gap: 0.75rem; align-items: center; margin-bottom: 0.5rem; list-style: none; }
+button { cursor: pointer; padding: 0.4rem 0.8rem; }
+button:disabled { cursor: not-allowed; opacity: 0.6; }
