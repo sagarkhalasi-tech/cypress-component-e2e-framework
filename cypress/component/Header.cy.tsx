@@ -2,7 +2,7 @@ import { Header } from '../../src/components/Header';
 
 const user = { email: 'qa@example.com', name: 'Sagar QA' };
 
-describe('Header component', () => {
+describe('Header component', { tags: ['@component', '@regression'] }, () => {
   it('shows a login link and cart count for a guest', () => {
     cy.mountWithProviders(<Header user={null} cartCount={2} onLogout={cy.stub()} />);
     cy.contains('a', 'Log in').should('have.attr', 'href', '/login');

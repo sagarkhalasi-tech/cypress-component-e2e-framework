@@ -1,7 +1,7 @@
 import { ProductList } from '../../src/components/ProductList';
 import { monitor, mouse, usbHub } from '../support/fixtures';
 
-describe('ProductList component', () => {
+describe('ProductList component', { tags: ['@component', '@regression'] }, () => {
   it('renders one card per product', () => {
     cy.mount(<ProductList products={[mouse, usbHub, monitor]} onAdd={cy.stub()} />);
     cy.get('[data-cy=product-card]').should('have.length', 3);

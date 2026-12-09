@@ -19,7 +19,7 @@ function Harness() {
   );
 }
 
-describe('ShopProvider state', () => {
+describe('ShopProvider state', { tags: ['@component', '@regression'] }, () => {
   beforeEach(() => {
     cy.clearLocalStorage();
     cy.mount(

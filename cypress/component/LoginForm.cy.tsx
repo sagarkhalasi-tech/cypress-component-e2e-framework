@@ -1,6 +1,6 @@
 import { LoginForm } from '../../src/components/LoginForm';
 
-describe('LoginForm component', () => {
+describe('LoginForm component', { tags: ['@component', '@regression'] }, () => {
   it('renders empty fields and an enabled button', () => {
     cy.mount(<LoginForm onSubmit={cy.stub()} />);
     cy.get('[data-cy=email]').should('have.value', '');

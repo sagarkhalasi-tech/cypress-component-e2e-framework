@@ -4,5 +4,5 @@
     "types": ["cypress", "node", "vite/client"],
     "isolatedModules": false
   },
-  "include": ["../cypress.config.ts", "./**/*.ts", "./**/*.tsx", "../src"]
+  "include": ["../cypress.config.ts", "./mochawesome.d.ts", "./**/*.ts", "./**/*.tsx", "../src"]
 }

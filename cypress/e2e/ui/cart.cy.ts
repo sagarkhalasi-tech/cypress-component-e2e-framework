@@ -1,7 +1,7 @@
 import { cartPage } from '../../pages/CartPage';
 import { productsPage } from '../../pages/ProductsPage';
 
-describe('Cart (E2E)', () => {
+describe('Cart (E2E)', { tags: ['@e2e', '@regression'] }, () => {
   it('shows an empty cart message', () => {
     cartPage.visit();
     cy.dataCy('cart-empty').should('be.visible');

@@ -1,6 +1,6 @@
 import { loginPage } from '../../pages/LoginPage';
 
-describe('Login (E2E)', () => {
+describe('Login (E2E)', { tags: ['@e2e', '@smoke', '@regression'] }, () => {
   beforeEach(() => {
     loginPage.visit();
   });

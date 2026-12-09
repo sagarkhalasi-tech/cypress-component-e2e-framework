@@ -2,7 +2,7 @@ import { ProductsPage } from '../../src/pages/ProductsPage';
 import { monitor, mouse } from '../support/fixtures';
 
 // Page-level component test: the network is stubbed with cy.intercept.
-describe('ProductsPage component (network stubbed)', () => {
+describe('ProductsPage component (network stubbed)', { tags: ['@component', '@regression'] }, () => {
   it('loads products from a stubbed API', () => {
     cy.intercept('GET', '/api/products*', [mouse, monitor]).as('getProducts');
     cy.mountWithProviders(<ProductsPage />);

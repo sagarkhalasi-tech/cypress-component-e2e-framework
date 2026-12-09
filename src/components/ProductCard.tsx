@@ -22,7 +22,7 @@ export function ProductCard({ product, onAdd }: Props) {
         data-cy="add-to-cart"
         disabled={soldOut}
         onClick={() => onAdd(product)}
-        aria-label={`Add ${product.name} to cart`}
+        aria-label={`Add to cart: ${product.name}`}
       >
         Add to cart
       </button>

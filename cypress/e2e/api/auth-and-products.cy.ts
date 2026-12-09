@@ -1,4 +1,4 @@
-describe('API: health, auth and products', () => {
+describe('API: health, auth and products', { tags: ['@api', '@smoke', '@regression'] }, () => {
   it('GET /api/health returns ok', () => {
     cy.request('/api/health').then(({ status, body }) => {
       expect(status).to.eq(200);

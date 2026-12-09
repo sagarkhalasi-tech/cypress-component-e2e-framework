@@ -3,7 +3,7 @@ import { checkoutPage } from '../../pages/CheckoutPage';
 import { loginPage } from '../../pages/LoginPage';
 import { productsPage } from '../../pages/ProductsPage';
 
-describe('Full purchase journey (E2E)', () => {
+describe('Full purchase journey (E2E)', { tags: ['@e2e', '@smoke', '@critical'] }, () => {
   it('login -> search -> add -> cart -> checkout -> confirmation -> order exists in API', () => {
     loginPage.visit().loginAs('qa@example.com', 'Password123!');
     cy.location('pathname').should('eq', '/products');

@@ -1,4 +1,4 @@
-describe('API: orders', () => {
+describe('API: orders', { tags: ['@api', '@regression'] }, () => {
   let token: string;
   const customer = { name: 'Sagar Khalasi', address: '12 MG Road, Ahmedabad' };
 

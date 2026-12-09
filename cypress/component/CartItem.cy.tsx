@@ -1,7 +1,7 @@
 import { CartItem } from '../../src/components/CartItem';
 import { mouse } from '../support/fixtures';
 
-describe('CartItem component', () => {
+describe('CartItem component', { tags: ['@component', '@regression'] }, () => {
   const mountLine = (quantity: number) => {
     const onQuantityChange = cy.stub().as('onQuantityChange');
     const onRemove = cy.stub().as('onRemove');
